@@ -1,0 +1,48 @@
+# Windows 11 Auto-Maintenance - Git Ignore File
+
+# Log files
+*.log
+*.log.*
+logs/*.log
+logs/*.json
+
+# Generated scheduler files
+scheduler/generated/*.xml
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# PowerShell transcript files
+*.transcript.log
+
+# Test results
+test-results-*.json
+
+# OS generated files
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Windows specific
+desktop.ini
+ehthumbs.db
+*.lnk
+
+# Backup files
+*.backup
+*-backup.*
+
+# Lock files
+*.lock
+locks/*.lock

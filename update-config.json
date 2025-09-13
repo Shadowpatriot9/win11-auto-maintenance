@@ -1,0 +1,98 @@
+{
+  "_comment": "Windows 11 Master Auto-Update Configuration",
+  "_description": "This file controls all aspects of the automatic update system",
+  
+  "CoreSettings": {
+    "MaxRetries": 3,
+    "RetryDelay": 30,
+    "ContinueOnFailure": true,
+    "ForceCompletion": true,
+    "LogRetention": 30
+  },
+  
+  "UpdatePhases": {
+    "EnableWindowsUpdate": true,
+    "EnableChocolatey": true,
+    "EnableWinget": true,
+    "EnableNpm": true,
+    "EnablePip": true,
+    "EnableSystemCleanup": true,
+    "EnableAppUpdates": true
+  },
+  
+  "AppManagement": {
+    "AutoCloseApps": [
+      "EADesktop",
+      "EA Desktop",
+      "EA",
+      "Steam",
+      "Epic Games Launcher",
+      "Battle.net",
+      "Ubisoft Connect Launcher"
+    ],
+    "UpdateRequiredApps": [
+      "Steam",
+      "Epic Games Launcher", 
+      "Battle.net",
+      "Ubisoft Connect",
+      "EA Desktop",
+      "Origin"
+    ],
+    "AppUpdateTimeout": 300,
+    "ForceCloseTimeout": 10
+  },
+  
+  "AdvancedSettings": {
+    "RebootIfRequired": false,
+    "ActiveHours": {
+      "Start": "08:00",
+      "End": "20:00"
+    },
+    "MaintenanceWindow": {
+      "Start": "02:00",
+      "End": "06:00"
+    },
+    "NetworkRequirements": {
+      "RequireInternet": true,
+      "MinBandwidthMbps": 10,
+      "TimeoutSeconds": 30
+    }
+  },
+  
+  "SteamSettings": {
+    "LaunchArgs": ["-silent", "-autoupdate"],
+    "UpdateWaitTime": 60,
+    "MaxUpdateTime": 300,
+    "CheckForRunningGames": true
+  },
+  
+  "EASettings": {
+    "AutoClose": true,
+    "LaunchWaitTime": 30,
+    "UpdateCheckTime": 60,
+    "ForceCloseAfterUpdate": true
+  },
+  
+  "SystemCleanup": {
+    "CleanTempFiles": true,
+    "CleanRecycleBin": true,
+    "RunDiskCleanup": true,
+    "CleanOldLogs": true,
+    "CleanWindowsUpdate": true,
+    "MaxTempFileAge": 1
+  },
+  
+  "Logging": {
+    "EnableFileLogging": true,
+    "EnableEventLogging": true,
+    "EnableConsoleOutput": true,
+    "LogLevel": "Info",
+    "DetailedLogging": false
+  },
+  
+  "Notifications": {
+    "ShowToastNotifications": false,
+    "EmailSummary": false,
+    "LogOnlyErrors": false
+  }
+}
